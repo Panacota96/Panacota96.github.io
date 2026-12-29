@@ -21,51 +21,57 @@
         <a href="projects.html">Projects</a>
         <a href="services.html">Services</a>
         <a href="background.html">Background</a>
+        <a href="index.html#contact">Contact</a>
       </nav>
-      <button id="theme" type="button" aria-label="Switch between light and dark">◐</button>
+      <button id="theme" type="button" aria-label="Switch between light and dark" title="Light or dark">◐</button>
     </div>
   </header>
   <main id="main" class="wrap">
     <h1>Rakvor suite</h1>
     <p class="lead">Eleven forensic tools for Windows 10 and 11, written in Rust. Each one has a command line and a desktop app.</p>
-    <p class="note">Public downloads are being prepared. Until then, <a href="https://www.linkedin.com/in/ing-dsantiagog/">ask me</a> for a copy.</p>
+    <ul class="jump">
+      <li><a href="#collect">Collect and register evidence</a></li>
+      <li><a href="#examine">Examine a file, a message or a certificate</a></li>
+      <li><a href="#report">Build the timeline and the report</a></li>
+    </ul>
+    <p class="note">Select a tool to download its latest version from GitHub. Free for non-commercial use; commercial use needs a written licence.</p>
 
-    <section>
-      <h2>Start and collect</h2>
+    <section id="collect">
+      <h2>Collect and register evidence</h2>
       <dl class="rows">
-        <dt>RV Hub</dt>
+        <dt><a href="https://github.com/Panacota96/rv-hub/releases/latest">RV Hub</a></dt>
         <dd>The window an examiner opens first. It finds the installed tools, checks their signatures, launches them on a case and verifies the whole case.</dd>
-        <dt>RV Triage</dt>
+        <dt><a href="https://github.com/Panacota96/rv-triage/releases/latest">RV Triage</a></dt>
         <dd>Live Windows triage from a USB stick: volatile data, event logs, registry hives, prefetch, browsers and tasks, in a hashed and logged package.</dd>
-        <dt>RV HashInv</dt>
+        <dt><a href="https://github.com/Panacota96/rv-hashinv/releases/latest">RV HashInv</a></dt>
         <dd>Evidence inventory. It hashes every file, detects its real type, flags anomalies and registers the evidence of a case.</dd>
       </dl>
     </section>
 
-    <section>
-      <h2>Examine</h2>
+    <section id="examine">
+      <h2>Examine a file, a message or a certificate</h2>
       <dl class="rows">
-        <dt>RV PDFAuth</dt>
+        <dt><a href="https://github.com/Panacota96/rv-pdfauth/releases/latest">RV PDFAuth</a></dt>
         <dd>Signals of modification in PDFs. Every saved revision is extracted and compared visually, with metadata, fonts, signatures and hidden content.</dd>
-        <dt>RV ImgAuth</dt>
+        <dt><a href="https://github.com/Panacota96/rv-imgauth/releases/latest">RV ImgAuth</a></dt>
         <dd>Signals of modification in photos and screenshots: structure, metadata, double compression, noise maps and copy-move.</dd>
-        <dt>RV AvAuth</dt>
+        <dt><a href="https://github.com/Panacota96/rv-avauth/releases/latest">RV AvAuth</a></dt>
         <dd>Authenticity signals in audio and video: container structure and encoder traces.</dd>
-        <dt>RV MailAuth</dt>
+        <dt><a href="https://github.com/Panacota96/rv-mailauth/releases/latest">RV MailAuth</a></dt>
         <dd>Authenticity signals in email: DKIM and ARC verified again offline, the Received path, dates and attachments.</dd>
-        <dt>RV RSMF</dt>
+        <dt><a href="https://github.com/Panacota96/rv-rsmf/releases/latest">RV RSMF</a></dt>
         <dd>Converts WhatsApp, Telegram, Teams and mobile-tool chat exports to RSMF 2.0 for Relativity. Each message is traced to its source line.</dd>
-        <dt>RV CertCheck</dt>
+        <dt><a href="https://github.com/Panacota96/rv-certcheck/releases/latest">RV CertCheck</a></dt>
         <dd>Validates certificate chains, revocation, timestamp tokens and trust lists found in evidence.</dd>
       </dl>
     </section>
 
-    <section>
-      <h2>Bring the case together</h2>
+    <section id="report">
+      <h2>Build the timeline and the report</h2>
       <dl class="rows">
-        <dt>RV Timeline</dt>
+        <dt><a href="https://github.com/Panacota96/rv-timeline/releases/latest">RV Timeline</a></dt>
         <dd>One cited timeline of the case, built from the verified runs of the other tools.</dd>
-        <dt>RV Report</dt>
+        <dt><a href="https://github.com/Panacota96/rv-report/releases/latest">RV Report</a></dt>
         <dd>Assembles one expert report from the verified runs and quotes each tool word for word. It never writes a conclusion.</dd>
       </dl>
     </section>
